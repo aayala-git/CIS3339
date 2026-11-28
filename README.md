@@ -1,4 +1,4 @@
-# Homework 1 Instructions to Run
+# Homework 1 | Instructions to Run | 
 
 Vue 3 (Composition API, Vue Router, Pinia) frontend, Express REST API, and MongoDB (Mongoose) storage.
 The assignment text is in `ASSIGNMENT.md`.
@@ -6,7 +6,7 @@ The assignment text is in `ASSIGNMENT.md`.
 ## Required software
 - Node.js 18+ and npm
 - MongoDB Community Edition running locally (no authentication)
-- A modern web browser
+- A web browser
 
 ## Environment variables
 Defined in the committed `.env` file at the project root:
@@ -33,9 +33,6 @@ npm start
 ```
 Open **http://localhost:3000**.
 
-## Development mode (optional)
-Run `npm run dev:backend` and `npm run dev:frontend` in two terminals, then open http://localhost:5173. Vite proxies `/api` to port 3000.
-
 ## API summary
 | Method | Path | Purpose |
 | --- | --- | --- |
@@ -47,3 +44,7 @@ Run `npm run dev:backend` and `npm run dev:frontend` in two terminals, then open
 | DELETE | `/api/enrollments/:id` | remove an enrollment |
 
 Duplicates return `409`, validation problems `400`, missing records `404`.
+
+## AI Assistance Disclosure
+
+AI was used to help build this project. I ran the application locally, tested the features in the assignment's test checklist with MongoDB, and reviewed the code manually for inconsistancies within the code. 
