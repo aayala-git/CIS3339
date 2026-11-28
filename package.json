@@ -1,0 +1,8 @@
+{
+  "name": "cis3339-homework1",
+  "private": true,
+  "scripts": {
+    "build": "cd frontend && npm run build",
+    "start": "node backend/server.js"
+  }
+}
