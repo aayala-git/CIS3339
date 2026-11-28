@@ -5,7 +5,7 @@ The assignment text is in `ASSIGNMENT.md`.
 
 ## Required software
 - Node.js 18+ and npm
-- MongoDB Community Edition running locally (no authentication)
+- MongoDB Community Edition running locally 
 - A web browser
 
 ## Environment variables
@@ -47,4 +47,4 @@ Duplicates return `409`, validation problems `400`, missing records `404`.
 
 ## AI Assistance Disclosure
 
-AI was used to help build this project. I ran the application locally, tested the features in the assignment's test checklist with MongoDB, and reviewed the code manually for inconsistancies within the code. 
+AI was used to help build this project. I ran the application locally, tested the features in the assignment's test checklist with MongoDB, and reviewed the code manually for inconsistancies within the code, while testing my own as well. 
