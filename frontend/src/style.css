@@ -1,10 +1,10 @@
 :root {
   --ink: #1d2433; --muted: #5b6475; --paper: #f5f3ee; --card: #ffffff; --line: #d9d5ca;
-  --brand: #243b6b; --brand-d: #182a4f; --accent: #b4552d; --ok: #1f6b45; --ok-bg: #e4f2ea; --err: #9b1c1c; --err-bg: #fbe8e6;
+  --brand: #077ec4; --brand-d: #182a4f; --accent: #b4552d; --ok: #1f6b45; --ok-bg: #e4f2ea; --err: #9b1c1c; --err-bg: #fbe8e6;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
-h1, h2, .brand { font-family: Georgia, "Times New Roman", serif; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.5 "Times New Roman", Times, serif; }
+h1, h2, .brand { font-family: "Times New Roman", Times, serif; }
 h1 { font-size: 2rem; margin: 1.5rem 0 1rem; }
 h2 { font-size: 1.25rem; margin: 0 0 .75rem; }
 .wrap { max-width: 960px; margin: 0 auto; padding: 0 1rem 3rem; }
