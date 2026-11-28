@@ -1,4 +1,4 @@
-# Homework 1 ad
+# Homework 1 Instructions to Run
 
 Vue 3 (Composition API, Vue Router, Pinia) frontend, Express REST API, and MongoDB (Mongoose) storage.
 The assignment text is in `ASSIGNMENT.md`.
